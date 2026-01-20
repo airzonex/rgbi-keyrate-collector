@@ -1,0 +1,29 @@
+[project]
+name = "rgbi-vs-cbkeyrate"
+version = "0.1.0"
+description = "\"rgbi index versus central bank key rate analysis\""
+authors = [
+    {name = "Airat Khaziev",email = "air.zone.startup@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.4.0,<3.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "requests (>=2.32.5,<3.0.0)",
+    "apimoex (>=1.4.0,<2.0.0)",
+    "bs4 (>=0.0.2,<0.0.3)",
+    "matplotlib (>=3.10.8,<4.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.1.0,<8.0.0)"
+]
+
+[tool.poetry.scripts]
+rgbi-keyrate = "rgbi_vs_cbkeyrate.main:run"

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.python-version
+poetry.toml
+data/
+dist/
+docs/
+notebooks/
+*.pyc
+*.egg-info/
